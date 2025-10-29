@@ -144,7 +144,7 @@ Output: 8 Emotion Classes + Confidence Scores
 
 ### Baseline Implementation
 
-This work builds upon the foundational 1D-CNN implementation by **Adelaide Feliciano Lampiao Miguel** ([purnima99/EmotionDetection](https://github.com/purnima99/EmotionDetection)):
+This work builds upon the foundational 1D-CNN implementation by **purnima** ([purnima99/EmotionDetection](https://github.com/purnima99/EmotionDetection)):
 
 **Original Achievements:**
 - 1D-CNN architecture achieving ~80% accuracy
@@ -177,7 +177,7 @@ This work builds upon the foundational 1D-CNN implementation by **Adelaide Felic
 - Repository: [audio_emotion_detection](https://github.com/ValterSalimo/audio_emotion_detection)
 
 **Original Baseline:**
-- Author: Adelaide Feliciano Lampiao Miguel
+- Author: purnima
 - GitHub: [purnima99/EmotionDetection](https://github.com/purnima99/EmotionDetection)
 
 ---
@@ -194,7 +194,7 @@ This work builds upon the foundational 1D-CNN implementation by **Adelaide Felic
 }
 
 @misc{adelaide_emotion_baseline_2025,
-  author = {Adelaide Feliciano Lampiao Miguel},
+  author = {purnima},
   title = {Real-Time Emotion Detection and Voice Manipulation},
   year = {2025},
   publisher = {GitHub},
